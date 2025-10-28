@@ -47,3 +47,6 @@ coverage.info
 .tmp/
 .nuke/temp/
 **/*.received.cs
+test/
+log*.txt
+.vexi/
